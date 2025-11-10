@@ -1,0 +1,268 @@
+/* --- CLEAN FADED HERO BACKGROUND --- */
+
+.welcome-body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* Gradient blend: top = image, bottom = soft beige */
+  background: 
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.3) 0%, rgba(244, 241, 234, 0.95) 90%),
+    url('welcomepic.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Welcome box (center) */
+.welcome-box {
+  background-color: rgba(255, 248, 240, 0.9); /* semi-transparent cream */
+  padding: 50px 70px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.welcome-box h1 {
+  color: #3b2f2f;
+  margin-bottom: 15px;
+}
+
+.welcome-box p {
+  font-size: 16px;
+  color: #4e4035;
+  margin-bottom: 25px;
+}
+
+.welcome-box button {
+  background-color: #8b5e3c;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.welcome-box button:hover {
+  background-color: #a47148;
+}
+
+
+
+/* Global style */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f1ea; /* soft beige */
+  color: #3b2f2f; /* dark earthy brown */
+}
+
+
+/* --- EXPLORE PAGE STYLE --- */
+
+.explore-body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #eaf3fa; /* soft travel blue */
+  color: #333;
+  text-align: center;
+}
+
+/* Navbar (blue theme) */
+.navbar {
+  display: flex;
+  align-items: center;
+  background-color: #2e78b7;
+  padding: 12px 25px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+h1 {
+  font-size: 2.2em;
+  color: #1a5c94;
+  margin-top: 40px;
+  position: relative;
+}
+
+h1::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(to right, #1a5c94, #4fa3e2);
+  margin: 8px auto 0;
+  border-radius: 2px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  background-color: rgba(255, 255, 255, 0.15);
+  padding: 8px 16px;
+  border-radius: 20px;
+  margin-right: 10px;
+  transition: all 0.3s ease;
+}
+
+.navbar a:hover {
+  background-color: white;
+  color: #2e78b7;
+}
+
+h1::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(to right, #1a5c94, #4fa3e2);
+  margin: 8px auto 0;
+  border-radius: 2px;
+}
+
+/* === Search === */
+#searchBar {
+  width: 300px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+#searchBtn {
+  padding: 10px 16px;
+  background-color: #2e78b7;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#searchBtn:hover {
+  background-color: #1a5c94;
+}
+
+/* === Result card === */
+.country-card {
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 350px;
+  margin: 30px auto;
+  padding: 20px;
+  animation: fadeInUp 0.5s ease;
+}
+
+.country-card img {
+  width: 120px;
+  border-radius: 8px;
+}
+
+.country-card h2 {
+  color: #1a5c94;
+  margin-bottom: 10px;
+}
+
+/* === Add to My Trips button === */
+#addTripBtn {
+  background-color: #2e78b7;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#addTripBtn:hover {
+  background-color: #1a5c94;
+}
+
+h1, p {
+  text-align: center;
+}
+#tripsContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+
+/* === Animation === */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.remove-btn {
+  background-color: #d9534f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.remove-btn:hover {
+  background-color: 7;
+}
+
+
+.trip-input {
+  width: 90%;
+  padding: 8px;
+  margin: 5px 0 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.trip-textarea {
+  width: 90%;
+  height: 80px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  padding: 8px;
+  resize: none;
+}
+
+.bucket-list {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+  margin-left: 20px;
+}
+
+.bucket-list li {
+  margin: 5px 0;
+}
+
+.bucket-actions {
+  margin-top: 10px;
+}
+
+.saveTripBtn {
+  background-color: #2e78b7;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.saveTripBtn:hover {
+  background-color: #1a5c94;
+}
+
